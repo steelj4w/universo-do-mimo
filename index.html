@@ -231,12 +231,11 @@
     .produto-card {
       display: flex;
       align-items: center;
-      justify-content: space-between;
       gap: 12px;
-      padding: 14px;
+      padding: 12px;
       border-radius: 14px;
-      background: rgba(15, 6, 36, 0.5);
-      border: 1px solid rgba(255, 255, 255, 0.1);
+      background: rgba(15, 6, 36, 0.52);
+      border: 1px solid rgba(255, 255, 255, 0.12);
       text-decoration: none;
       color: var(--text-main);
       transition: border-color 0.15s ease, transform 0.15s ease;
@@ -247,21 +246,33 @@
       transform: translateY(-1px);
     }
 
+    .produto-thumb {
+      width: 68px;
+      height: 68px;
+      border-radius: 12px;
+      background: #FFFFFF;
+      object-fit: contain;
+      padding: 4px;
+      flex-shrink: 0;
+    }
+
     .produto-info {
       text-align: left;
       flex: 1;
+      min-width: 0;
     }
 
     .produto-tag {
       display: inline-block;
-      font-size: 11px;
-      font-weight: 700;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.3px;
       color: var(--accent-yellow);
-      margin-bottom: 4px;
+      margin-bottom: 3px;
     }
 
     .produto-titulo {
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 700;
       line-height: 1.3;
       margin-bottom: 4px;
@@ -270,7 +281,7 @@
     .produto-preco {
       font-size: 13px;
       color: #86EFAC;
-      font-weight: 700;
+      font-weight: 800;
     }
 
     .produto-cta {
@@ -279,8 +290,15 @@
       color: var(--bg-dark);
       font-size: 12px;
       font-weight: 800;
-      padding: 9px 12px;
+      padding: 9px 11px;
       border-radius: 10px;
+    }
+
+    .vitrine-disclaimer {
+      margin-top: 12px;
+      text-align: center;
+      font-size: 11px;
+      color: rgba(255, 255, 255, 0.58);
     }
 
     .site-footer {
@@ -323,9 +341,10 @@
     <section id="secao-vitrine" class="vitrine" aria-label="Achadinhos Pet em Destaque">
       <div class="vitrine-header">
         <h2>Achadinhos em Destaque</h2>
-        <span>Ofertas selecionadas</span>
+        <span>Curadoria Shopee</span>
       </div>
       <div id="vitrine-grid" class="vitrine-grid"></div>
+      <p class="vitrine-disclaimer">*Preços e disponibilidade podem variar na Shopee.</p>
     </section>
 
     <footer class="site-footer">
@@ -358,15 +377,37 @@
       }, 220);
     });
 
-    // 2. Vitrine de Achadinhos (basta adicionar objetos neste array para exibir os cards automaticamente)
-    // Exemplo de item:
-    // {
-    //   tag: "EM ALTA",
-    //   titulo: "Cama Nuvem Pelúcia Super Macia",
-    //   preco: "A partir de R$ 49,90",
-    //   url: "https://s.shopee.com.br/SEU-LINK-AQUI"
-    // }
-    const vitrineItens = [];
+    // 2. Vitrine de Achadinhos (basta editar ou adicionar objetos neste array)
+    const vitrineItens = [
+      {
+        tag: "CÃES • NOTA 5,0★",
+        titulo: "Tapete Higiênico Blue Premium 82x60cm (30 un.)",
+        preco: "A partir de R$ 73,40",
+        img: "img/tapete-blue-premium.jpg",
+        url: "https://s.shopee.com.br/1qec0jhGyc"
+      },
+      {
+        tag: "LOJA OFICIAL • 4,9★",
+        titulo: "Ração Quatree Gourmet Gatos 10,1Kg",
+        preco: "A partir de R$ 121,76",
+        img: "img/racao-quatree-gatos.jpg",
+        url: "https://s.shopee.com.br/3B9zaNRjWn"
+      },
+      {
+        tag: "30MIL+ VENDIDOS • 4,9★",
+        titulo: "Cama Caminha Pet Lavável c/ Zíper + Almofadinha",
+        preco: "A partir de R$ 59,97",
+        img: "img/cama-pet-lavavel.jpg",
+        url: "https://s.shopee.com.br/6fjrlesWBo"
+      },
+      {
+        tag: "20MIL+ VENDIDOS • 4,6★",
+        titulo: "Areia Biodegradável 4Kg 100% Natural",
+        preco: "A partir de R$ 35,98",
+        img: "img/areia-biodegradavel-4kg.jpg",
+        url: "https://s.shopee.com.br/5VXuNq6Tnf"
+      }
+    ];
 
     if (vitrineItens.length > 0) {
       const secaoVitrine = document.getElementById("secao-vitrine");
@@ -379,7 +420,12 @@
         card.target = "_blank";
         card.rel = "noopener noreferrer";
 
+        const thumbHtml = item.img
+          ? `<img class="produto-thumb" src="${item.img}" alt="${item.titulo}" loading="lazy" />`
+          : "";
+
         card.innerHTML = `
+          ${thumbHtml}
           <div class="produto-info">
             <span class="produto-tag">${item.tag || "OFERTA PET"}</span>
             <div class="produto-titulo">${item.titulo}</div>
