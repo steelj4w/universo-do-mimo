@@ -4,132 +4,403 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Universo do Mimo — Grupo VIP de Ofertas Pet</title>
+  <meta
+    name="description"
+    content="Entre gratuitamente no Grupo VIP do Universo do Mimo no WhatsApp e receba ofertas, cupons e achadinhos pet da Shopee todos os dias."
+  />
+  <meta name="theme-color" content="#1B0B3B" />
 
-  <!-- ESPAÇO PARA O PIXEL DA META (<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '2970264000017769');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=2970264000017769&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+  <!-- Open Graph -->
+  <meta property="og:title" content="Universo do Mimo — Grupo VIP de Ofertas Pet" />
+  <meta
+    property="og:description"
+    content="Ofertas, cupons e achadinhos pet selecionados todos os dias no WhatsApp. Acesso gratuito."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://universodomimo.tech/" />
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '2970264000017769');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img
+      height="1"
+      width="1"
+      style="display:none"
+      src="https://www.facebook.com/tr?id=2970264000017769&ev=PageView&noscript=1"
+      alt=""
+    />
+  </noscript>
+  <!-- End Meta Pixel Code -->
 
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg-dark: #1B0B3B;
+      --bg-mid: #3B1278;
+      --accent-yellow: #FFD23F;
+      --accent-yellow-soft: rgba(255, 210, 63, 0.16);
+      --wa-green: #25D366;
+      --wa-green-hover: #2EE573;
+      --wa-text: #082313;
+      --card-bg: rgba(255, 255, 255, 0.08);
+      --card-border: rgba(255, 255, 255, 0.16);
+      --text-main: #FFFFFF;
+      --text-muted: #E3DCF5;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
     body {
       min-height: 100vh;
       display: flex;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 24px;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      color: #ffffff;
-      background: linear-gradient(160deg, #12152e 0%, #3d2163 55%, #243b61 100%);
-      text-align: center;
+      padding: 24px 16px 36px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text-main);
+      background:
+        radial-gradient(circle at 80% 10%, rgba(255, 210, 63, 0.14), transparent 40%),
+        linear-gradient(160deg, var(--bg-dark) 0%, var(--bg-mid) 100%);
+      -webkit-font-smoothing: antialiased;
     }
+
+    .container {
+      width: 100%;
+      max-width: 440px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
     .card {
       width: 100%;
-      max-width: 400px;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      border-radius: 20px;
-      padding: 32px 24px;
-      backdrop-filter: blur(10px);
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 22px;
+      padding: 30px 22px;
+      text-align: center;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 18px 42px rgba(10, 4, 24, 0.45);
     }
+
     .badge {
       display: inline-block;
-      background: rgba(37, 211, 102, 0.18);
-      color: #6bff9f;
+      background: var(--accent-yellow-soft);
+      border: 1px solid rgba(255, 210, 63, 0.4);
+      color: var(--accent-yellow);
       font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.5px;
-      padding: 6px 12px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      padding: 6px 14px;
       border-radius: 999px;
       margin-bottom: 16px;
     }
+
     h1 {
-      font-size: 24px;
-      margin-bottom: 8px;
+      font-size: 26px;
+      line-height: 1.2;
+      font-weight: 800;
+      margin-bottom: 10px;
     }
-    p {
+
+    .subtitle {
       font-size: 15px;
-      line-height: 1.45;
-      color: #e2e0f0;
-      margin-bottom: 24px;
-    }
-    .spinner {
-      width: 34px;
-      height: 34px;
-      border: 3px solid rgba(255, 255, 255, 0.2);
-      border-top-color: #25d366;
-      border-radius: 50%;
-      margin: 0 auto 14px;
-      animation: spin 0.8s linear infinite;
-    }
-    @keyframes spin { to { transform: rotate(360deg); } }
-    .status {
-      font-size: 13px;
-      color: #cfcbe6;
+      line-height: 1.5;
+      color: var(--text-muted);
       margin-bottom: 20px;
     }
-    .btn {
-      display: block;
+
+    .benefits {
+      list-style: none;
+      text-align: left;
+      background: rgba(15, 6, 36, 0.42);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .benefits li {
+      font-size: 14px;
+      line-height: 1.35;
+      color: #F4F0FF;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .benefits .check {
+      color: var(--accent-yellow);
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+
+    .btn-wa {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
       width: 100%;
-      background: #25d366;
-      color: #0b2414;
+      background: var(--wa-green);
+      color: var(--wa-text);
       text-decoration: none;
       font-weight: 800;
       font-size: 16px;
-      padding: 16px 20px;
-      border-radius: 12px;
-      box-shadow: 0 8px 20px rgba(37, 211, 102, 0.3);
-      transition: transform 0.15s ease;
+      letter-spacing: 0.2px;
+      padding: 17px 20px;
+      border-radius: 14px;
+      box-shadow: 0 10px 26px rgba(37, 211, 102, 0.35);
+      transition: transform 0.15s ease, background-color 0.15s ease;
+      cursor: pointer;
     }
-    .btn:active { transform: scale(0.98); }
-    .footer {
-      margin-top: 18px;
+
+    .btn-wa:hover {
+      background: var(--wa-green-hover);
+    }
+
+    .btn-wa:active {
+      transform: scale(0.98);
+    }
+
+    .helper-text {
+      margin-top: 14px;
       font-size: 12px;
-      color: rgba(255, 255, 255, 0.65);
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    /* Vitrine de Achadinhos (ativada automaticamente quando houver itens cadastrados) */
+    .vitrine {
+      display: none;
+      width: 100%;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 22px;
+      padding: 22px 18px;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    .vitrine.ativa {
+      display: block;
+    }
+
+    .vitrine-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+      gap: 8px;
+    }
+
+    .vitrine-header h2 {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--accent-yellow);
+    }
+
+    .vitrine-header span {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .vitrine-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .produto-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px;
+      border-radius: 14px;
+      background: rgba(15, 6, 36, 0.5);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      text-decoration: none;
+      color: var(--text-main);
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .produto-card:hover {
+      border-color: rgba(255, 210, 63, 0.55);
+      transform: translateY(-1px);
+    }
+
+    .produto-info {
+      text-align: left;
+      flex: 1;
+    }
+
+    .produto-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent-yellow);
+      margin-bottom: 4px;
+    }
+
+    .produto-titulo {
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.3;
+      margin-bottom: 4px;
+    }
+
+    .produto-preco {
+      font-size: 13px;
+      color: #86EFAC;
+      font-weight: 700;
+    }
+
+    .produto-cta {
+      flex-shrink: 0;
+      background: var(--accent-yellow);
+      color: var(--bg-dark);
+      font-size: 12px;
+      font-weight: 800;
+      padding: 9px 12px;
+      border-radius: 10px;
+    }
+
+    .site-footer {
+      text-align: center;
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.55);
     }
   </style>
 </head>
 <body>
-  <main class="card">
-    <span class="badge">ACESSO GRATUITO • WHATSAPP</span>
-    <h1>Universo do Mimo</h1>
-    <p>Ofertas e cupons pet da Shopee selecionados todos os dias para o seu cão ou gato.</p>
+  <div class="container">
+    <main class="card">
+      <span class="badge">ACESSO GRATUITO • GRUPO VIP</span>
+      <h1>Universo do Mimo</h1>
+      <p class="subtitle">
+        Ofertas, cupons e achadinhos pet da Shopee selecionados todos os dias para economizar e mimar seu cão ou gato.
+      </p>
 
-    <div class="spinner" aria-hidden="true"></div>
-    <div class="status">Abrindo o Grupo VIP automaticamente...</div>
+      <ul class="benefits">
+        <li><span class="check">✓</span><span>Promoções reais e itens em alta todos os dias no WhatsApp</span></li>
+        <li><span class="check">✓</span><span>Camas, brinquedos, comedouros e acessórios pet</span></li>
+        <li><span class="check">✓</span><span>100% gratuito, sem spam e você pode sair quando quiser</span></li>
+      </ul>
 
-    <!-- COLE O LINK COMPLETO DO SEU GRUPO NO HREF ABAIXO -->
-    <a
-      id="btn-whatsapp"
-      class="btn"
-      href="https://chat.whatsapp.com/ICVPy89WdlmFjX5MdAgPwe?s=sh&p=a&iam=2"
-    >
-      ENTRAR NO GRUPO VIP AGORA
-    </a>
+      <a
+        id="btn-whatsapp"
+        class="btn-wa"
+        href="https://chat.whatsapp.com/ICVPy89WdlmFjX5MdAgPwe"
+        rel="noopener"
+      >
+        ENTRAR NO GRUPO VIP AGORA
+      </a>
 
-    <div class="footer">Se não abrir automaticamente, toque no botão verde acima.</div>
-  </main>
+      <p class="helper-text">
+        Toque no botão verde acima para abrir direto no WhatsApp.
+      </p>
+    </main>
+
+    <!-- Vitrine de Achadinhos: aparece automaticamente quando você adicionar itens no array vitrineItens abaixo -->
+    <section id="secao-vitrine" class="vitrine" aria-label="Achadinhos Pet em Destaque">
+      <div class="vitrine-header">
+        <h2>Achadinhos em Destaque</h2>
+        <span>Ofertas selecionadas</span>
+      </div>
+      <div id="vitrine-grid" class="vitrine-grid"></div>
+    </section>
+
+    <footer class="site-footer">
+      Universo do Mimo • Curadoria de ofertas pet
+    </footer>
+  </div>
 
   <script>
-    const linkGrupo = document.getElementById("btn-whatsapp").href;
+    // 1. Disparo do evento Lead ao clicar no botão do Grupo VIP (com micro-atraso para garantir envio no Pixel)
+    const btnWhatsApp = document.getElementById("btn-whatsapp");
+    let redirecionando = false;
 
-    // Aguarda 1,5s para garantir o registro de visualização da página antes de redirecionar
-    setTimeout(() => {
-      window.location.href = linkGrupo;
-    }, 2000);
+    btnWhatsApp.addEventListener("click", function (event) {
+      event.preventDefault();
+      if (redirecionando) return;
+      redirecionando = true;
+
+      const destino = btnWhatsApp.href;
+      btnWhatsApp.textContent = "ABRINDO O WHATSAPP...";
+
+      if (typeof fbq === "function") {
+        fbq("track", "Lead", {
+          content_name: "Grupo VIP WhatsApp",
+          content_category: "Pet"
+        });
+      }
+
+      setTimeout(function () {
+        window.location.href = destino;
+      }, 220);
+    });
+
+    // 2. Vitrine de Achadinhos (basta adicionar objetos neste array para exibir os cards automaticamente)
+    // Exemplo de item:
+    // {
+    //   tag: "EM ALTA",
+    //   titulo: "Cama Nuvem Pelúcia Super Macia",
+    //   preco: "A partir de R$ 49,90",
+    //   url: "https://s.shopee.com.br/SEU-LINK-AQUI"
+    // }
+    const vitrineItens = [];
+
+    if (vitrineItens.length > 0) {
+      const secaoVitrine = document.getElementById("secao-vitrine");
+      const vitrineGrid = document.getElementById("vitrine-grid");
+
+      vitrineItens.forEach(function (item) {
+        const card = document.createElement("a");
+        card.className = "produto-card";
+        card.href = item.url;
+        card.target = "_blank";
+        card.rel = "noopener noreferrer";
+
+        card.innerHTML = `
+          <div class="produto-info">
+            <span class="produto-tag">${item.tag || "OFERTA PET"}</span>
+            <div class="produto-titulo">${item.titulo}</div>
+            <div class="produto-preco">${item.preco || "Ver preço na Shopee"}</div>
+          </div>
+          <span class="produto-cta">Ver oferta</span>
+        `;
+
+        card.addEventListener("click", function () {
+          if (typeof fbq === "function") {
+            fbq("trackCustom", "CliqueVitrine", {
+              content_name: item.titulo
+            });
+          }
+        });
+
+        vitrineGrid.appendChild(card);
+      });
+
+      secaoVitrine.classList.add("ativa");
+    }
   </script>
 </body>
 </html>
