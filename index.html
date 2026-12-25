@@ -353,17 +353,13 @@
   </div>
 
   <script>
-    // 1. Disparo do evento Lead ao clicar no botão do Grupo VIP (com micro-atraso para garantir envio no Pixel)
+    // 1. Disparo síncrono do evento Lead no clique (preserva o gesto nativo do toque para abrir o app do WhatsApp no iOS e Android)
     const btnWhatsApp = document.getElementById("btn-whatsapp");
-    let redirecionando = false;
+    let leadEnviado = false;
 
-    btnWhatsApp.addEventListener("click", function (event) {
-      event.preventDefault();
-      if (redirecionando) return;
-      redirecionando = true;
-
-      const destino = btnWhatsApp.href;
-      btnWhatsApp.textContent = "ABRINDO O WHATSAPP...";
+    btnWhatsApp.addEventListener("click", function () {
+      if (leadEnviado) return;
+      leadEnviado = true;
 
       if (typeof fbq === "function") {
         fbq("track", "Lead", {
@@ -371,10 +367,6 @@
           content_category: "Pet"
         });
       }
-
-      setTimeout(function () {
-        window.location.href = destino;
-      }, 220);
     });
 
     // 2. Vitrine de Achadinhos (basta editar ou adicionar objetos neste array)
